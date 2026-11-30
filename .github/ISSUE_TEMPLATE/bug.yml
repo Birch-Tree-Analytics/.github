@@ -1,0 +1,66 @@
+name: Bug
+description: Report unexpected behavior.
+type: Bug
+body:
+  - type: textarea
+    id: in_plain_words
+    attributes:
+      label: In plain words
+      description: Summarize the problem so someone can understand it without reading the details.
+      placeholder: Briefly describe what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome should fixing this issue achieve?
+      placeholder: Describe the expected outcome after the fix.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (in / out)
+      description: What is included and excluded in the fix?
+      placeholder: "In: ...\nOut: ..."
+  - type: textarea
+    id: acceptance_evidence
+    attributes:
+      label: Acceptance evidence
+      description: What evidence will show that the issue is fixed?
+      placeholder: Describe observable results or checks.
+  - type: textarea
+    id: rule_ids
+    attributes:
+      label: Rule IDs (with a few words each)
+      description: List applicable rule IDs and a short explanation for each.
+      placeholder: "rule-1 - public content boundary\nrule-2 - data handling"
+  - type: textarea
+    id: decisions_needed
+    attributes:
+      label: Decisions needed from Martin
+      description: List decisions that need Martin's input, or write "None."
+      placeholder: None.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List prerequisites or write "None."
+      placeholder: None.
+  - type: input
+    id: where_it_happened
+    attributes:
+      label: Where it happened
+      description: Name the repository, skill, or agent and include its version.
+      placeholder: Repository, skill, or agent name and version
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Expected vs actual
+      description: What did you expect, and what happened instead?
+      placeholder: "Expected: ...\nActual: ..."
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the issue.
+      placeholder: "1. ...\n2. ...\n3. ..."

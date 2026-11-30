@@ -1,0 +1,64 @@
+name: Scope change
+description: Request a change after the agreed scope has been set.
+type: Scope change
+body:
+  - type: textarea
+    id: in_plain_words
+    attributes:
+      label: In plain words
+      description: Summarize the requested change so someone can understand it without reading the details.
+      placeholder: Briefly describe what needs to change.
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome should this change achieve?
+      placeholder: Describe the intended outcome.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (in / out)
+      description: What is included and excluded?
+      placeholder: "In: ...\nOut: ..."
+  - type: textarea
+    id: acceptance_evidence
+    attributes:
+      label: Acceptance evidence
+      description: What evidence will show that the goal is met?
+      placeholder: Describe observable results or checks.
+  - type: textarea
+    id: rule_ids
+    attributes:
+      label: Rule IDs (with a few words each)
+      description: List applicable rule IDs and a short explanation for each.
+      placeholder: "rule-1 - public content boundary\nrule-2 - data handling"
+  - type: textarea
+    id: decisions_needed
+    attributes:
+      label: Decisions needed from Martin
+      description: List decisions that need Martin's input, or write "None."
+      placeholder: None.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List prerequisites or write "None."
+      placeholder: None.
+  - type: textarea
+    id: spec_change
+    attributes:
+      label: What changes against the agreed spec?
+      description: Describe the difference from the agreed specification.
+      placeholder: Describe the current agreed scope and the requested difference.
+  - type: dropdown
+    id: commercial_cover
+    attributes:
+      label: Commercial cover
+      description: Is the change covered by the agreed offer?
+      options:
+        - Covered by the agreed offer
+        - Needs Martin
+    validations:
+      required: true

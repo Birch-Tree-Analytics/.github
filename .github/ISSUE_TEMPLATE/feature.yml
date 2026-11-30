@@ -1,0 +1,54 @@
+name: Feature
+description: Propose a new capability or improvement.
+type: Feature
+body:
+  - type: textarea
+    id: in_plain_words
+    attributes:
+      label: In plain words
+      description: Summarize the request so someone can understand it without reading the details.
+      placeholder: Briefly describe what is needed and why.
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What outcome should this work achieve?
+      placeholder: Describe the intended outcome.
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (in / out)
+      description: What is included and excluded?
+      placeholder: "In: ...\nOut: ..."
+  - type: textarea
+    id: acceptance_evidence
+    attributes:
+      label: Acceptance evidence
+      description: What evidence will show that the goal is met?
+      placeholder: Describe observable results or checks.
+  - type: textarea
+    id: rule_ids
+    attributes:
+      label: Rule IDs (with a few words each)
+      description: List applicable rule IDs and a short explanation for each.
+      placeholder: "rule-1 - public content boundary\nrule-2 - data handling"
+  - type: textarea
+    id: decisions_needed
+    attributes:
+      label: Decisions needed from Martin
+      description: List decisions that need Martin's input, or write "None."
+      placeholder: None.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List prerequisites or write "None."
+      placeholder: None.
+  - type: textarea
+    id: planned_sub_issues
+    attributes:
+      label: Planned sub-issues
+      description: List planned sub-issues, one line each.
+      placeholder: One sub-issue per line.
